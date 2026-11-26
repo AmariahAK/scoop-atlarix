@@ -1,0 +1,29 @@
+{
+    "version": "15.19.5",
+    "description": "AI coding agent in your terminal that works with any model",
+    "homepage": "https://atlarix.dev/cli",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://atlarix.dev/terms"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.19.5/atlarix-cli-windows-x64.zip",
+            "hash": "5ff581aa3a76057b86ccbdcc978081628e7021306d2a4b775962ac828f02738b"
+        }
+    },
+    "bin": "atlarix.exe",
+    "checkver": {
+        "github": "https://github.com/AmariahAK/atlarix-releases"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/AmariahAK/atlarix-releases/releases/download/v$version/atlarix-cli-windows-x64.zip",
+                "hash": {
+                    "url": "https://github.com/AmariahAK/atlarix-releases/releases/download/v$version/SHA256SUMS-cli.txt"
+                }
+            }
+        }
+    }
+}
