@@ -1,5 +1,5 @@
 {
-    "version": "15.24.5",
+    "version": "15.24.6",
     "description": "AI coding agent in your terminal that works with any model",
     "homepage": "https://atlarix.dev/cli",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.24.5/atlarix-cli-windows-x64.zip",
-            "hash": "5de90aac19e181a5a47b0ea0ed983a9d5f8e463b65569e2d074f441ddfedeb9a"
+            "url": "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.24.6/atlarix-cli-windows-x64.zip",
+            "hash": "4c798e522552cee9be2faaf0c3bfaf3637d1a7892700d4d76e19aff946d444a5"
         }
     },
     "bin": "atlarix.exe",
