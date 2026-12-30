@@ -1,5 +1,5 @@
 {
-    "version": "16.0.1",
+    "version": "16.1.0",
     "description": "The Private AI Agent",
     "homepage": "https://atlarix.dev/cli",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AmariahAK/atlarix-releases/releases/download/v16.0.1/atlarix-cli-windows-x64.zip",
-            "hash": "a41b05fa804e2dcc2484fc970de9ffea1c69a385c6e221e0c5a325846339523f"
+            "url": "https://github.com/AmariahAK/atlarix-releases/releases/download/v16.1.0/atlarix-cli-windows-x64.zip",
+            "hash": "cf1bfbb8608aa47b636bfad574b39f12100239f89e5f409927999dfb3bee7f84"
         }
     },
     "bin": "atlarix.exe",
